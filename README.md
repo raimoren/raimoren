@@ -21,3 +21,9 @@ Utilities, self-hosted tools and software experiments beyond home automation.
 Projects will be listed here as they become publicly available.
 
 [Browse my public repositories](https://github.com/raimoren?tab=repositories)
+
+## Support my work
+
+[☕ Buy Me a Coffee](https://buymeacoffee.com/raimoren)
+
+Voluntary support helps me develop, test, document and maintain my software projects. It does not purchase a software license, early access or guaranteed technical support. My creator page is live; payment setup is pending. Once enabled, contributions will be received through my Czech-registered s.r.o.
