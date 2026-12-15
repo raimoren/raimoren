@@ -1,0 +1,23 @@
+# raimoren
+
+**Home Assistant · Automation · Software**
+
+I build practical software for connected homes and the systems behind them. My focus is on making things easier to configure, reliable in everyday use, and straightforward to maintain.
+
+## Projects
+
+### Home Assistant
+
+Custom integrations, dashboards and automation tools that make Home Assistant more useful.
+
+<!-- Add published Home Assistant projects here with a short description and links to the repository, documentation and installation instructions. -->
+
+### Other projects
+
+Utilities, self-hosted tools and software experiments beyond home automation.
+
+<!-- Add other published projects here with a short description and links to their repository and documentation. -->
+
+Projects will be listed here as they become publicly available.
+
+[Browse my public repositories](https://github.com/raimoren?tab=repositories)
