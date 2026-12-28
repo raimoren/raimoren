@@ -10,7 +10,9 @@ I build practical software for connected homes and the systems behind them. My f
 
 Custom integrations, dashboards and automation tools that make Home Assistant more useful.
 
-<!-- Add published Home Assistant projects here with a short description and links to the repository, documentation and installation instructions. -->
+**[LightLayer](https://github.com/raimoren/ha-lightlayer)** brings smart bulbs, relays, switches and sensors together in Home Assistant. Set up a wall switch, schedule brightness throughout the day or trigger an automation with a double press.
+
+[Installation](https://github.com/raimoren/ha-lightlayer#installation) · [Český návod](https://github.com/raimoren/ha-lightlayer/blob/master/docs/README.cs.md) · [Stable release](https://github.com/raimoren/ha-lightlayer/releases/latest) · [All releases and previews](https://github.com/raimoren/ha-lightlayer/releases)
 
 ### Other projects
 
